@@ -1,0 +1,8 @@
+issue,rule_applied,rows_affected
+Raw dataset size,Loaded online_retail.csv with ISO-8859-1 encoding,541909
+Missing CustomerID,Dropped rows with no CustomerID because they cannot be assigned to a customer,135080
+Exact duplicate rows,Dropped fully identical rows (drop_duplicates on all columns),5225
+Refund or cancellation invoices,Rows whose InvoiceNo starts with C moved to refunds.csv and excluded from RFM,8872
+Zero or negative quantity or unit price,Removed sales rows with Quantity <= 0 or UnitPrice <= 0,40
+Derived column added,TotalAmount = Quantity x UnitPrice added to every clean sales row,392692
+Clean sales rows retained,Final rows saved to clean_transactions.csv and loaded into Oracle,392692

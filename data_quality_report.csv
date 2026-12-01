@@ -1,0 +1,7 @@
+Step,Rows
+Raw rows,541909
+Removed missing CustomerID,135080
+Removed duplicate rows,5225
+Refund rows kept separately,8872
+Removed zero or negative quantity/price,40
+Clean sales rows,392692

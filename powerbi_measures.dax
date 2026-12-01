@@ -1,0 +1,17 @@
+Total Revenue = SUM(clean_transactions[TotalAmount])
+
+Customers = DISTINCTCOUNT(clean_transactions[CustomerID])
+
+Orders = DISTINCTCOUNT(clean_transactions[InvoiceNo])
+
+Revenue per Customer = DIVIDE([Total Revenue], [Customers])
+
+Avg Orders per Customer = DIVIDE([Orders], [Customers])
+
+Revenue Share = DIVIDE([Total Revenue], CALCULATE([Total Revenue], REMOVEFILTERS(rfm_results)))
+
+Customer Share = DIVIDE([Customers], CALCULATE([Customers], REMOVEFILTERS(rfm_results)))
+
+Avg Recency (days) = AVERAGE(rfm_results[Recency])
+
+Avg Frequency = AVERAGE(rfm_results[Frequency])
